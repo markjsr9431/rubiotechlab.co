@@ -5,6 +5,7 @@ import type React from "react"
 import { motion } from "framer-motion"
 import HeroSection from "@/components/hero-section"
 import { ContentBlocks } from "@/components/content-blocks"
+import { ProjectsSection } from "@/components/projects-section"
 import { ServicesSection } from "@/components/services-section"
 import { Footer } from "@/components/footer"
 import { FloatingButton } from "@/components/floating-button"
@@ -42,6 +43,11 @@ export default function Home() {
       <section id="content">
         <ScrollRevealSection delay={0.2}>
           <ContentBlocks language={language} />
+        </ScrollRevealSection>
+      </section>
+      <section id="projects">
+        <ScrollRevealSection delay={0.4}>
+          <ProjectsSection language={language} />
         </ScrollRevealSection>
       </section>
       <section id="services">

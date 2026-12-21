@@ -31,6 +31,33 @@ export const translations = {
           "Guías detalladas, trucos y comparativas de los principales sistemas operativos para optimizar el rendimiento de tus dispositivos.",
       },
     },
+    projects: {
+      title: "Proyectos",
+      subtitle: "Aplicaciones y plataformas desarrolladas para resolver necesidades reales.",
+      visit: "Visitar sitio",
+      items: {
+        techcheck: {
+          title: "TechCheck PC",
+          description: "Sitio para diagnosticar problemas de PC.",
+        },
+        kit: {
+          title: "Kit de Emergencia",
+          description: "Plataforma para administrar kits de supervivencia.",
+        },
+        coach: {
+          title: "Coach Piperubio",
+          description: "Control de atletas, pagos y rendimiento.",
+        },
+        sleep: {
+          title: "Calculator Dream",
+          description: "Calculadora de sueño y ciclos circadianos.",
+        },
+        wedding: {
+          title: "Invitación de Boda",
+          description: "Invitación digital de matrimonio.",
+        },
+      },
+    },
     services: {
       title: "Servicios Especializados",
       subtitle: "Soluciones tecnológicas profesionales para mantener tus equipos funcionando de manera óptima.",
@@ -126,6 +153,33 @@ export const translations = {
         title: "Operating Systems",
         description:
           "Detailed guides, tricks and comparisons of the main operating systems to optimize the performance of your devices.",
+      },
+    },
+    projects: {
+      title: "Projects",
+      subtitle: "Apps and platforms built to solve real-world needs.",
+      visit: "Visit site",
+      items: {
+        techcheck: {
+          title: "TechCheck PC",
+          description: "A site to diagnose PC problems.",
+        },
+        kit: {
+          title: "Emergency Kit",
+          description: "A platform to manage survival kits.",
+        },
+        coach: {
+          title: "Coach Piperubio",
+          description: "Athlete tracking, payments and performance.",
+        },
+        sleep: {
+          title: "Calculator Dream",
+          description: "Sleep calculator and circadian cycles.",
+        },
+        wedding: {
+          title: "Wedding Invitation",
+          description: "Digital wedding invitation.",
+        },
       },
     },
     services: {

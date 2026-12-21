@@ -14,14 +14,13 @@ export default function HeroSection({ language }: HeroSectionProps) {
   const t = translations[language as keyof typeof translations]
 
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-cyan-50 via-white to-purple-50 dark:from-black dark:via-gray-900 dark:to-black relative overflow-hidden">
-      {/* Background Effects */}
-      <div className="absolute inset-0 bg-grid-pattern opacity-5 dark:opacity-10"></div>
-      <div className="absolute top-20 left-10 w-72 h-72 bg-cyan-400/20 rounded-full blur-3xl animate-pulse"></div>
-      <div className="absolute bottom-20 right-10 w-96 h-96 bg-purple-400/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
+    <section className="min-h-screen flex items-center justify-center bg-background relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(0,229,255,0.12),transparent_40%),radial-gradient(circle_at_bottom_left,_rgba(168,85,247,0.12),transparent_40%)]"></div>
+      
 
       <div className="container mx-auto px-4 text-center relative z-10">
         <motion.div
+          className="relative z-10"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
@@ -31,7 +30,7 @@ export default function HeroSection({ language }: HeroSectionProps) {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-5xl md:text-7xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-cyan-600 to-purple-600 dark:from-cyan-400 dark:to-purple-400"
+            className="text-5xl md:text-7xl font-bold mb-6 text-foreground"
           >
             {t.hero.title}
           </motion.h1>
